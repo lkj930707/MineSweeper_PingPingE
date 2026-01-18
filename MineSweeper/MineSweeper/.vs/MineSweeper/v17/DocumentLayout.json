@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|d:\\gittest\\lion_pingping\\minesweeper\\minesweeper\\minesweeper\\playgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|solutionrelative:minesweeper\\playgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\minesweeper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|solutionrelative:minesweeper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\minesweeper\\mineui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|solutionrelative:minesweeper\\mineui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\minesweeper\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE890BE6-9526-4BE1-AEC6-7B13EE0B31D7}|MineSweeper\\MineSweeper.csproj|solutionrelative:minesweeper\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayGame.cs",
+              "DocumentMoniker": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\PlayGame.cs",
+              "RelativeDocumentMoniker": "MineSweeper\\PlayGame.cs",
+              "ToolTip": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\PlayGame.cs",
+              "RelativeToolTip": "MineSweeper\\PlayGame.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAQwE4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:40:21.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "State.cs",
+              "DocumentMoniker": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\State.cs",
+              "RelativeDocumentMoniker": "MineSweeper\\State.cs",
+              "ToolTip": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\State.cs",
+              "RelativeToolTip": "MineSweeper\\State.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:21:48.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MineUI.cs",
+              "DocumentMoniker": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\MineUI.cs",
+              "RelativeDocumentMoniker": "MineSweeper\\MineUI.cs",
+              "ToolTip": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\MineUI.cs",
+              "RelativeToolTip": "MineSweeper\\MineUI.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAswLgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:55:48.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\Program.cs",
+              "RelativeDocumentMoniker": "MineSweeper\\Program.cs",
+              "ToolTip": "D:\\gitTest\\Lion_PingPIng\\MineSweeper\\MineSweeper\\MineSweeper\\Program.cs",
+              "RelativeToolTip": "MineSweeper\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:47:06.072Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\bin\Debug\MineSweeper.exe.config
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\bin\Debug\MineSweeper.exe
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\bin\Debug\MineSweeper.pdb
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\obj\Debug\MineSweeper.csproj.AssemblyReference.cache
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\obj\Debug\MineSweeper.csproj.CoreCompileInputs.cache
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\obj\Debug\MineSweeper.exe
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\obj\Debug\MineSweeper.pdb
+D:\gitTest\Lion_PingPIng\MineSweeper\MineSweeper\MineSweeper\obj\Debug\MineSweeper.exe.config
